@@ -209,13 +209,13 @@
           The user will enter a few pieces of information into the command line: The type of investment they want (Loan or Bank Account) and the bank they are doing it through. If they do a bank account investment, they choose the type of account they want it to be in, and then the amount of money they want to put in and the years they want it to gain interest. For the loan, they can choose if it will be an auto loan or mortgage, then set the purchase price and down payment, and then choose the term/years of the loan.
         </p>
         <p>
-          There are 4 main components of this program: The Call class, which holds the start and end floor information; The Elevator abstract class, which has 4 subclasses (StandardElevator, FreightElevator, PenthouseElevator, ExpressElevator), all of which handle the calls based on their operating preference; The Scheduler interface, which has 2 implementations(SimpleScheduler and ComplexScheduler), that both determine which elevators will take the calls; and the Simulator class, which houses the main function for the program coordinates all of the classes to produce the program's output.
+          This program is comprised of multiple interfaces and abstract classes to organize the calculation process. BankAccount and Loan are abstract classes that implement the Investment interface, where CheckingAccount and SavingsAccount extend BankAccount, and AutoLoan and Mortgage extend Loan. We also have Bank abstract class, which is extended by ChaseBank, BankOfAmerica, and WellsFargoBank (all of these hold real rates that the banks offer). We also have InvestmentResult and LoanResult, which holds the information calculated from the user's input. All of these classes are used by Simulator, the main class, to produce an output for the user to interact with. Simulator is supported by the interface SimulatorStategy, and its implementations InvestmentStrategy and LoanStrategy, which utilize the strategy pattern for the user (Loan and BankAccount are different strategies for calculation your investment).
         </p>
         <p>
-          This project made me realize how important it is to make sure you are testing all of your classes together. While you can develop classes on your own, you won't truly know what they need until you make tests with them using mocked objects and working on your main class earlier on.
+          When working on this project, I learned a lot about patience. In the last project I worked on, I realized it was important to see how every class works together sooner than later. However, with this project, it took a lot longer to put each piece together. Because I had no other choice to wait, it made me focus on improving my own code as best as I can, and also take more time reviewing others' code and commenting on it.
         </p>
         <p>
-          <-- To the left is an image of one of the Elevator Simulator's possible outputs
+          <-- To the left are images of the Financial Investment Simulator's possible outputs, which follow the loan pathway (top) and the bank account pathway (bottom)
         </p>
 
 
